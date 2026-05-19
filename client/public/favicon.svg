@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="7" fill="url(#bg)"/>
+  <!-- Clockwise arc ~300°: starts upper-right, loops full circle, ends at top -->
+  <path d="M 22.06 12.5 A 7 7 0 1 1 16 9"
+        stroke="white" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+  <!-- Arrowhead at (16,9): clockwise tangent at top points right -->
+  <path d="M 12.5 6 L 16 9 L 12.5 12"
+        stroke="white" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
